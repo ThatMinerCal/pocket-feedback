@@ -1,11 +1,13 @@
 {
- "code": 9,
- "name": "1.7",
- "sha256": "f2d5f59cc58020eed91bf7229fc3c2ad406c34a1c7d3e1e8f3ba39998e5e772e",
+ "code": 10,
+ "name": "1.8",
+ "sha256": "7cd90a255f4181c4248bfcd9e2437a9ba40c7843aad625176b767fb0cdead73b",
  "notes": [
-  "New: Rewrite story. Has every chapter the AI wrote written again, by whichever model you pick",
-  "Say what should be different, or leave it empty for the same story written better",
-  "Work from the version you have, or start fresh",
-  "The old version is kept, so you can compare the two"
+  "Tweak: say what to change, like a username or who says what, and it goes through the whole story. You see every change first, and can undo it",
+  "Story memory: a page on who's alive, who knows what and who's together, which the AI follows and you can correct",
+  "Rewrite from any chapter, keeping the ones before it",
+  "Read a chapter from someone else's side",
+  "Write a missing scene",
+  "Check for slips, and choose which to fix"
  ]
 }
