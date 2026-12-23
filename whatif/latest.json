@@ -1,12 +1,11 @@
 {
- "code": 8,
- "name": "1.6",
- "sha256": "9b84e158cb3c1d370038cbbc9bbdb564c80cb18ad8b1d0d99606c08ab2eaf960",
+ "code": 9,
+ "name": "1.7",
+ "sha256": "f2d5f59cc58020eed91bf7229fc3c2ad406c34a1c7d3e1e8f3ba39998e5e772e",
  "notes": [
-  "Ships has its own section, next to People on the home screen",
-  "Find ships: type a group or show, tick the ships you want, and it makes the files one after another",
-  "Type a ship name like Sodani and it works out who's in it",
-  "Ship files show their ship name",
-  "Fixed: names with the family name first, like Jeung Yoonchae, are now spotted in stories"
+  "New: Rewrite story. Has every chapter the AI wrote written again, by whichever model you pick",
+  "Say what should be different, or leave it empty for the same story written better",
+  "Work from the version you have, or start fresh",
+  "The old version is kept, so you can compare the two"
  ]
 }
