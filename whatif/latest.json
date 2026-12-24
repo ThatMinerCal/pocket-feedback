@@ -1,13 +1,14 @@
 {
- "code": 10,
- "name": "1.8",
- "sha256": "7cd90a255f4181c4248bfcd9e2437a9ba40c7843aad625176b767fb0cdead73b",
+ "code": 11,
+ "name": "1.9",
+ "sha256": "38c153b35d6c64c56a97e46a9008527d24085463505892a43ea2c2ed20b7e5aa",
  "notes": [
-  "Tweak: say what to change, like a username or who says what, and it goes through the whole story. You see every change first, and can undo it",
-  "Story memory: a page on who's alive, who knows what and who's together, which the AI follows and you can correct",
-  "Rewrite from any chapter, keeping the ones before it",
-  "Read a chapter from someone else's side",
-  "Write a missing scene",
-  "Check for slips, and choose which to fix"
+  "What-ifs now run as long as the original, instead of ending early. You can still let the AI decide",
+  "Keep going: carry on past an ending",
+  "Swapping or renaming people? It suggests Tweak, which keeps every chapter",
+  "If Google goes quiet, it moves to another model instead of waiting",
+  "Tweak can change chapter titles, and undo up to five times",
+  "Clearer instructions for the AI on pacing, endings and the author's voice",
+  "Lots of fixes, including chapters lost when the phone was away from the PC"
  ]
 }
