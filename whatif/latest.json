@@ -1,14 +1,9 @@
 {
- "code": 11,
- "name": "1.9",
- "sha256": "38c153b35d6c64c56a97e46a9008527d24085463505892a43ea2c2ed20b7e5aa",
+ "code": 12,
+ "name": "2.0",
+ "sha256": "c73b6ad532ab80de5b5a1e2e7ce711fa55719013cad707ebb194c5a9881df505",
  "notes": [
-  "What-ifs now run as long as the original, instead of ending early. You can still let the AI decide",
-  "Keep going: carry on past an ending",
-  "Swapping or renaming people? It suggests Tweak, which keeps every chapter",
-  "If Google goes quiet, it moves to another model instead of waiting",
-  "Tweak can change chapter titles, and undo up to five times",
-  "Clearer instructions for the AI on pacing, endings and the author's voice",
-  "Lots of fixes, including chapters lost when the phone was away from the PC"
+  "Don't send this chapter: keep any of the author's chapters from the AI. You can still read it, and the AI only gets a line you write",
+  "Choose chapters from the What if, Tweak or timeline screens, including earlier parts of a series"
  ]
 }
